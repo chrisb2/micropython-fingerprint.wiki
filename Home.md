@@ -10,10 +10,11 @@ Many sensors should be supported by this library based on what is supported by t
 | R311   | GROW  | No     | Std instructions only |
 | R308   | GROW  | No     | Minimal instructions only |
 | R307   | GROW  | No     | Std instructions only |
-| R307   | GROW  | No     | Std instructions only |
 | R306   | GROW  | No     | Std instructions only |
+| R305   | GROW  | No     | Std instructions only |
 | R304   | GROW  | No     | Std instructions only |
 | R303   | GROW  | No     | Std instructions only |
 | R302   | GROW  | No     | Std instructions only |
+| R301   | GROW  | No     | Std instructions only |
 | R300   | GROW  | No     | Std instructions only |
 | ZFM-20 | ZhianTec | No | Std instructions only |
