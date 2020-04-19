@@ -16,3 +16,4 @@ Many sensors should be supported by this library based on what is supported by t
 | R303   | GROW  | No     | Std instructions only |
 | R302   | GROW  | No     | Std instructions only |
 | R300   | GROW  | No     | Std instructions only |
+| ZFM-20 | ZhianTec | No | Std instructions only |
