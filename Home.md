@@ -1,0 +1,12 @@
+# Finger Print Modules
+
+Many sensors should be supported by this library based on what is supported by the original pyfingerprint library for Raspberry Pi and the datasheets of these sensors, however not all sensors support all the available functions. The following table attempts to summarize the current state. The 'tested' column indicates that I or another user has verified that the sensor works with this library.
+| Sensor | Maker | Tested | Comment |
+|--------|-------|--------|---------|
+| R503   | GROW  | Yes    | Led, reset, cancel, hand shake instructions |
+| R502   | GROW  | No     | Led instructions |
+| R501   | GROW  | No     | Std instructions only |
+| R311   | GROW  | No     | Std instructions only |
+| R308   | GROW  | No     | Minimal instructions only |
+| R307   | GROW  | No     | Std instructions only |
+| R300   | GROW  | No     | Std instructions only |
