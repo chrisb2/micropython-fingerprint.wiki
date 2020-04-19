@@ -4,7 +4,7 @@ Many sensors should be supported by this library based on what is supported by t
 | Sensor | Maker | Tested | Comment |
 |--------|-------|--------|---------|
 | R511   | GROW  | No     | Std instructions only |
-| R503   | GROW  | Yes    | Led, reset, cancel, hand shake instructions |
+| R503   | GROW  | Yes    | Std instructions, plus led, reset, cancel, hand shake instructions |
 | R502   | GROW  | No     | Led instructions |
 | R501   | GROW  | No     | Std instructions only |
 | R311   | GROW  | No     | Std instructions only |
